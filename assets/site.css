@@ -151,6 +151,7 @@ h1 span {
 .support-action h2 { margin-top: 0; }
 .support-action p { margin-bottom: 0; }
 .support-action .button { flex: 0 0 auto; }
+.support-address { margin: 14px 4px 0; font-size: .95rem !important; }
 
 footer {
   display: flex;
